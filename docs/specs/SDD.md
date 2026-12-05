@@ -5,7 +5,7 @@ tier: full
 version: 2.3.0
 status: current
 last_updated: 2026-12-05
-last_change: changes/v2.3.0-basabasi-privacy
+last_change: changes/archive/2026-12-05-v2.3.0-basabasi-privacy
 ---
 
 # SDD — rifaldiradya.com v2
