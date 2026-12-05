@@ -4,7 +4,7 @@ app: rifaldiradya.com
 tier: full
 bump: minor
 base_version: 2.2.0
-status: approved
+status: in-progress
 date: 2026-12-05
 ---
 
@@ -46,20 +46,20 @@ Pal's mobile party game **Basabasi: The Game** (Flutter, Android + iOS, publishe
 
 | Key | EN |
 | --- | --- |
-| `title` | Basabasi: The Game — Privacy Policy |
-| `updated` | Last updated: December 5, 2026 |
+| `title` | Basabasi: The Game Privacy Policy |
+| `updated` | Last updated: 5 December 2026 |
 | `intro` | Basabasi: The Game is a party game by Pal Studio (Rifaldi Radya Pratama) for Android and iOS. It collects no personal data. This page explains what the app keeps on your phone and what it never sends anywhere. |
 | `collectTitle` / `collectBody` | What we collect / Nothing. The app has no account or login and no server of its own. We don't receive your name, contacts, location, device ID or anything you say while playing. The app doesn't use the microphone or camera. |
 | `deviceTitle` / `deviceIntro` / `deviceItems[]` / `deviceOutro` | What stays on your phone / To make the game work offline, the app saves a few things in its own storage on your device: / player names you type in; your last session, so you can play it again; which topics have come up, so they don't repeat too soon; your settings (sound on or off) and whether Premium is active. / This data never leaves your device and is not sent to us or anyone else. Uninstalling the app or clearing its data deletes all of it. |
 | `purchaseTitle` / `purchaseBody` | Premium purchase / Premium is a one-time purchase handled entirely by Google Play or the App Store. They process the payment under their own privacy policies; we never see your card or payment details. The app only saves on your phone that Premium is active, and asks the store again when you restore a purchase. |
 | `thirdTitle` / `thirdBody` | Analytics, ads and third parties / None. The app has no analytics, no ads and no tracking, and shares no data with third parties. |
 | `childrenTitle` / `childrenBody` | Children / The app collects no personal data from anyone, children included. |
-| `websiteTitle` / `websiteBody` | This website / This page is on rifaldiradya.com. How the website itself uses cookies and analytics is explained in the {link}website privacy policy{/link}. |
+| `websiteTitle` / `websiteBody` / `websiteLink` | This website / This page is on rifaldiradya.com. How the website itself uses cookies and analytics is explained in {link}. / the website’s privacy policy |
 | `changeTitle` / `changeBody` | Changes to this policy / If the app ever starts collecting data, this page will be updated before that version is released, and the date at the top will change. |
 | `contactTitle` / `contactBody` | Contact / Questions about this policy: {email}. |
 
-- `seo.basabasiPrivacy`: title "Basabasi: The Game — Privacy Policy", description "Privacy policy for the Basabasi: The Game mobile app: no personal data collected, everything stays on your phone, no ads or analytics."
-- ID copy is written in natural Indonesian by the builder and reviewed by Pal on devstaging (title "Basabasi: The Game — Kebijakan Privasi").
+- `seo.basabasiPrivacy`: title "Basabasi: The Game Privacy Policy", description "Privacy policy for the Basabasi: The Game mobile app: no personal data collected, everything stays on your phone, no ads or analytics."
+- ID copy is written in natural Indonesian by the builder and reviewed by Pal on devstaging (title "Kebijakan Privasi Basabasi: The Game").
 
 ### MODIFIED
 

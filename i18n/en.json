@@ -38,6 +38,10 @@
     "privacy": {
       "title": "Privacy | Rifaldi Radya Pratama",
       "description": "How rifaldiradya.com handles analytics cookies, your language and theme choice, the CV download and email. No tracking without consent."
+    },
+    "basabasiPrivacy": {
+      "title": "Basabasi: The Game Privacy Policy",
+      "description": "Privacy policy for the Basabasi: The Game mobile app: no personal data collected, everything stays on your phone, no ads or analytics."
     }
   },
   "work": {
@@ -221,6 +225,35 @@
     "emailBody": "Your message is used only to reply and talk about the role or project. It is not added to a mailing list or shared with anyone.",
     "contactTitle": "Questions",
     "contactBody": "Email {email} about anything on this page."
+  },
+  "basabasiPrivacy": {
+    "title": "Basabasi: The Game Privacy Policy",
+    "updated": "Last updated: 5 December 2026",
+    "intro": "Basabasi: The Game is a party game by Pal Studio (Rifaldi Radya Pratama) for Android and iOS. It collects no personal data. This page explains what the app keeps on your phone and what it never sends anywhere.",
+    "collectTitle": "What we collect",
+    "collectBody": "Nothing. The app has no account or login and no server of its own. We don’t receive your name, contacts, location, device ID or anything you say while playing. The app doesn’t use the microphone or the camera.",
+    "deviceTitle": "What stays on your phone",
+    "deviceIntro": "So the game works offline, the app saves a few things in its own storage on your device:",
+    "deviceItems": [
+      "the player names you type in;",
+      "your last session, so you can play it again;",
+      "which topics have come up, so they don’t repeat too soon;",
+      "your settings (sound on or off) and whether Premium is active."
+    ],
+    "deviceOutro": "This data never leaves your device and is not sent to us or anyone else. Uninstalling the app or clearing its data deletes all of it.",
+    "purchaseTitle": "Premium purchase",
+    "purchaseBody": "Premium is a one-time purchase handled entirely by Google Play or the App Store, under their own privacy policies. We never see your card or payment details. The app only saves on your phone that Premium is active, and asks the store again when you restore a purchase.",
+    "thirdTitle": "Analytics, ads and third parties",
+    "thirdBody": "None. The app has no analytics, no ads and no tracking, and it shares no data with third parties.",
+    "childrenTitle": "Children",
+    "childrenBody": "The app collects no personal data from anyone, children included.",
+    "websiteTitle": "This website",
+    "websiteBody": "This page is on rifaldiradya.com. How the website itself uses cookies and analytics is explained in {link}.",
+    "websiteLink": "the website’s privacy policy",
+    "changeTitle": "Changes to this policy",
+    "changeBody": "If the app ever starts collecting data, this page will be updated before that version is released, and the date at the top will change.",
+    "contactTitle": "Contact",
+    "contactBody": "Questions about this policy: {email}."
   },
   "notFound": {
     "title": "This page doesn't exist",

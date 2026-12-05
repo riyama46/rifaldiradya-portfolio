@@ -38,6 +38,10 @@
     "privacy": {
       "title": "Privasi | Rifaldi Radya Pratama",
       "description": "Cara rifaldiradya.com menangani cookie analitik, pilihan bahasa dan tema, unduhan CV, dan email. Tanpa pelacakan tanpa izin."
+    },
+    "basabasiPrivacy": {
+      "title": "Kebijakan Privasi Basabasi: The Game",
+      "description": "Kebijakan privasi app Basabasi: The Game: tidak ada data pribadi yang dikumpulkan, semuanya tetap di HP kamu, tanpa iklan dan tanpa analytics."
     }
   },
   "work": {
@@ -233,6 +237,35 @@
     "emailBody": "Pesanmu hanya dipakai untuk membalas dan membahas posisi atau proyeknya. Pesan itu tidak dimasukkan ke mailing list dan tidak dibagikan ke siapa pun.",
     "contactTitle": "Pertanyaan",
     "contactBody": "Kirim email ke {email} untuk pertanyaan apa pun tentang halaman ini."
+  },
+  "basabasiPrivacy": {
+    "title": "Kebijakan Privasi Basabasi: The Game",
+    "updated": "Terakhir diperbarui: 5 Desember 2026",
+    "intro": "Basabasi: The Game adalah party game dari Pal Studio (Rifaldi Radya Pratama) untuk Android dan iOS. App ini tidak mengumpulkan data pribadi apa pun. Halaman ini menjelaskan apa saja yang disimpan app di HP kamu, dan apa yang tidak pernah dikirim ke mana pun.",
+    "collectTitle": "Data yang kami kumpulkan",
+    "collectBody": "Tidak ada. App ini tidak punya akun, login, atau server sendiri. Kami tidak menerima nama, kontak, lokasi, ID perangkat, atau apa pun yang kamu ucapkan saat main. App ini juga tidak memakai mikrofon atau kamera.",
+    "deviceTitle": "Yang tersimpan di HP kamu",
+    "deviceIntro": "Supaya game bisa dimainkan offline, app menyimpan beberapa hal di penyimpanannya sendiri di perangkat kamu:",
+    "deviceItems": [
+      "nama pemain yang kamu ketik;",
+      "sesi terakhir, supaya bisa dimainkan lagi;",
+      "topik yang sudah keluar, supaya tidak cepat berulang;",
+      "setelan kamu (suara nyala atau mati) dan status Premium."
+    ],
+    "deviceOutro": "Data ini tidak pernah keluar dari perangkat kamu dan tidak dikirim ke kami atau siapa pun. Menghapus app atau menghapus data app akan menghapus semuanya.",
+    "purchaseTitle": "Pembelian Premium",
+    "purchaseBody": "Premium adalah pembelian sekali bayar yang sepenuhnya ditangani Google Play atau App Store, sesuai kebijakan privasi mereka masing-masing. Kami tidak pernah melihat data kartu atau pembayaran kamu. App hanya menyimpan di HP kamu bahwa Premium sudah aktif, dan bertanya lagi ke store saat kamu memulihkan pembelian.",
+    "thirdTitle": "Analytics, iklan, dan pihak ketiga",
+    "thirdBody": "Tidak ada. App ini tidak memakai analytics, tidak menampilkan iklan, tidak melacak, dan tidak membagikan data ke pihak ketiga.",
+    "childrenTitle": "Anak-anak",
+    "childrenBody": "App ini tidak mengumpulkan data pribadi dari siapa pun, termasuk anak-anak.",
+    "websiteTitle": "Situs ini",
+    "websiteBody": "Halaman ini ada di rifaldiradya.com. Cara situs ini sendiri memakai cookie dan analytics dijelaskan di {link}.",
+    "websiteLink": "kebijakan privasi situs",
+    "changeTitle": "Perubahan kebijakan",
+    "changeBody": "Kalau suatu saat app mulai mengumpulkan data, halaman ini akan diperbarui sebelum versi tersebut dirilis, dan tanggal di atas ikut berubah.",
+    "contactTitle": "Kontak",
+    "contactBody": "Pertanyaan tentang kebijakan ini: {email}."
   },
   "notFound": {
     "title": "Halaman ini tidak ada",

@@ -23,7 +23,7 @@ describe("SEO copy (PRD section 9 limits)", () => {
 
   it.each(["en", "id"] as const)("%s titles ≤ 60 and descriptions ≤ 155 characters", (lang) => {
     const { seo } = getDictionary(lang);
-    for (const page of [seo.home, seo.work, seo.privacy]) {
+    for (const page of [seo.home, seo.work, seo.privacy, seo.basabasiPrivacy]) {
       expect(page.title.length).toBeLessThanOrEqual(60);
       expect(page.description.length).toBeLessThanOrEqual(155);
     }

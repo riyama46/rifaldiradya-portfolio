@@ -36,6 +36,9 @@ for (const [path, status] of [
   ["/id", 200],
   ["/id/work", 200],
   ["/id/privacy", 200],
+  ["/basabasi/privacy", 200],
+  ["/id/basabasi/privacy", 200],
+  ["/basabasi", 404],
   ["/this-page-does-not-exist", 404],
 ] as const) {
   const response = await get(path);

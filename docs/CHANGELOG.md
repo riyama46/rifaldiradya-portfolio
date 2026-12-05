@@ -4,9 +4,19 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+## [2.3.0] - 2026-12-05
+
+Privacy policy page for the Basabasi: The Game mobile app. Details: `docs/changes/v2.3.0-basabasi-privacy/CHANGE.md`, decisions DEC-045..DEC-049 in `docs/decisions/DECISIONS.md`.
+
+### Added
+
+- S-05 at `/basabasi/privacy` and `/id/basabasi/privacy`: the app's privacy policy in EN and ID (no personal data collected, local-only storage, store-handled one-time purchase, no analytics or ads), linked from the app's About screen and required by Google Play and the App Store. Both URLs are in the sitemap with their own `lastmod`; the language toggle maps them to each other.
+
 ### Changed
 
 - The code is now MIT-licensed (`LICENSE`); site content (copy, CV, project texts and images) stays all rights reserved.
+- `check-deploy.mts` also expects the two Basabasi privacy URLs (200) and `/basabasi` (404).
+- Specs (`docs/specs/`) bumped to 2.3.0.
 
 ## [2.2.0] - 2026-10-29
 
