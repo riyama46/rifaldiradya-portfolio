@@ -6,7 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [2.3.0] - 2026-12-05
 
-Privacy policy page for the Basabasi: The Game mobile app. Details: `docs/changes/v2.3.0-basabasi-privacy/CHANGE.md`, decisions DEC-045..DEC-049 in `docs/decisions/DECISIONS.md`.
+Privacy policy page for the Basabasi: The Game mobile app. Details: `docs/changes/archive/2026-12-05-v2.3.0-basabasi-privacy/CHANGE.md`, decisions DEC-045..DEC-049 in `docs/decisions/DECISIONS.md`.
 
 ### Added
 
