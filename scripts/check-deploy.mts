@@ -114,8 +114,8 @@ check(
 const sitemap = await (await get("/sitemap.xml")).text();
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 check(
-  "sitemap.xml has 6 URLs on this origin",
-  locs.length === 6 && locs.every((loc) => loc.startsWith(origin)),
+  "sitemap.xml has 8 URLs on this origin",
+  locs.length === 8 && locs.every((loc) => loc.startsWith(origin)),
   `${locs.length} URLs`,
 );
 
