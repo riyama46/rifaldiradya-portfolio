@@ -17,16 +17,21 @@ async function lastProjectUpdate(): Promise<Date | undefined> {
   }
 }
 
-/** PRD section 9: the 6 public URLs, each with hreflang alternates (en, id, x-default). */
+const day = (date: string) => new Date(`${date}T00:00:00Z`);
+
+/** PRD section 9: the 8 public URLs, each with hreflang alternates (en, id, x-default). */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const origin = siteOrigin();
   const projectsUpdated = await lastProjectUpdate();
-  const privacyUpdated = new Date(`${siteConfig.privacyUpdated}T00:00:00Z`);
+  const staticUpdated: Record<string, Date> = {
+    "/privacy": day(siteConfig.privacyUpdated),
+    "/basabasi/privacy": day(siteConfig.basabasiPrivacyUpdated),
+  };
 
   return publicRoutes.flatMap((path) =>
     locales.map((lang) => ({
       url: `${origin}${localePath(path, lang)}`,
-      lastModified: path === "/privacy" ? privacyUpdated : projectsUpdated,
+      lastModified: staticUpdated[path] ?? projectsUpdated,
       alternates: { languages: languageAlternates(path, origin) },
     })),
   );

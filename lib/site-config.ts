@@ -24,6 +24,8 @@ export const siteConfig = {
   initials: "RR",
   /** Matches "Last updated" on S-03; the privacy pages' sitemap lastmod. */
   privacyUpdated: "2026-10-17",
+  /** Matches "Last updated" on S-05 (Basabasi app privacy); its sitemap lastmod (CHANGE v2.3.0). */
+  basabasiPrivacyUpdated: "2026-12-05",
   /** Hero stack line (CHANGE v2.2.0, Delta PRD section 4); scripts/og-images.mts reads the same list. */
   // Six short items so the hero still fits a 375 × 667 screen with the cookie banner (AC-1).
   stack: ["n8n", "LLM APIs", "Google Workspace", "C#", "ASP.NET", "SQL Server"],

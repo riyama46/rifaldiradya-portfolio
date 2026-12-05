@@ -9,7 +9,7 @@ export type Dictionary = typeof en;
 
 const dictionaries: Record<Locale, Dictionary> = { en, id };
 
-export const publicRoutes = ["/", "/work", "/privacy"] as const;
+export const publicRoutes = ["/", "/work", "/privacy", "/basabasi/privacy"] as const;
 
 export function isLocale(value: string | undefined): value is Locale {
   return value !== undefined && (locales as readonly string[]).includes(value);
