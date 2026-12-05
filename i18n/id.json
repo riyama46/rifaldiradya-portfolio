@@ -252,7 +252,7 @@
       "topik yang sudah keluar, supaya tidak cepat berulang;",
       "setelan kamu (suara nyala atau mati) dan status Premium."
     ],
-    "deviceOutro": "Data ini tidak pernah keluar dari perangkat kamu dan tidak dikirim ke kami atau siapa pun. Menghapus app atau menghapus data app akan menghapus semuanya.",
+    "deviceOutro": "Data ini tidak dikirim ke kami atau siapa pun. Kalau backup HP kamu aktif, Android atau iOS bisa ikut mencadangkannya ke akun Google atau iCloud kamu sendiri, sama seperti data app lain. Menghapus app atau menghapus data app akan menghapus semuanya dari HP kamu.",
     "purchaseTitle": "Pembelian Premium",
     "purchaseBody": "Premium adalah pembelian sekali bayar yang sepenuhnya ditangani Google Play atau App Store, sesuai kebijakan privasi mereka masing-masing. Kami tidak pernah melihat data kartu atau pembayaran kamu. App hanya menyimpan di HP kamu bahwa Premium sudah aktif, dan bertanya lagi ke store saat kamu memulihkan pembelian.",
     "thirdTitle": "Analytics, iklan, dan pihak ketiga",
