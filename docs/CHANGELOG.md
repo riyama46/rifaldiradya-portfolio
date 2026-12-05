@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+## [2.3.1] - 2026-12-05
+
+### Fixed
+
+- Basabasi privacy policy (EN and ID): no longer says the app's data "never leaves your device"; it now says the phone's own Google or iCloud backup may include it, as with any app. The app sends nothing anywhere itself.
+
 ## [2.3.0] - 2026-12-05
 
 Privacy policy page for the Basabasi: The Game mobile app. Details: `docs/changes/archive/2026-12-05-v2.3.0-basabasi-privacy/CHANGE.md`, decisions DEC-045..DEC-049 in `docs/decisions/DECISIONS.md`.
