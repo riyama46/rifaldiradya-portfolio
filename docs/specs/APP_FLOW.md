@@ -2,10 +2,10 @@
 doc: APP_FLOW
 app: rifaldiradya.com
 tier: full
-version: 2.2.0
+version: 2.3.0
 status: current
-last_updated: 2026-10-29
-last_change: changes/archive/2026-10-29-v2.2.0-hr-automation
+last_updated: 2026-12-05
+last_change: changes/v2.3.0-basabasi-privacy
 ---
 
 # App Flow Document — rifaldiradya.com v2
@@ -54,13 +54,14 @@ No other cookies. `localStorage` holds only `rr-theme` (`dark` | `light`, set by
 
 ## 2. Screen inventory
 
-There are 8 public screens (4 per language), 5 admin screens and 4 overlays. There are no other screens.
+There are 10 public screens (5 per language), 5 admin screens and 4 overlays. There are no other screens.
 
 | ID | EN route | ID route | Access | Render | Purpose | Feature |
 | --- | --- | --- | --- | --- | --- | --- |
 | S-01 | `/` | `/id` | Public | Static + revalidation | Homepage: role, proof, funnel to email/CV | F1, F3, F5 |
 | S-02 | `/work` | `/id/work` | Public | Static + revalidation | All published projects as case rows + group filter | F2, F3, F5 |
 | S-03 | `/privacy` | `/id/privacy` | Public | Static | Privacy & cookie policy | F8 |
+| S-05 | `/basabasi/privacy` | `/id/basabasi/privacy` | Public | Static | Privacy policy of the Basabasi: The Game mobile app (v2.3.0) | F8 |
 | S-04 | 404 (unknown path) | 404 under `/id/*` | Public | Static | Not found per language | F9 |
 | S-10 | `/admin/login` | — | Public (noindex) | Dynamic | Login form | F6 |
 | S-11 | `/admin` | — | Needs session | Dynamic | Project list | F7 |
@@ -93,6 +94,7 @@ Navigation not drawn so the diagram stays readable:
 - The bar & footer (G2) are on every public screen: name → S-01, Work → S-02, About → S-01 `#about`, Privacy → S-03, toggle → matching page in the other locale, email → email app.
 - Selected work items in S-01 link to the case row in S-02; live site links in S-01 and S-02 go out to a new tab.
 - S-04 has buttons to S-01 and S-02.
+- S-05 links to S-03 ("This website" section). No screen links to S-05; its entry points are the Basabasi app's About screen, the store listings and the sitemap.
 - S-12 and S-13 return to S-11 after Save, Cancel or Delete (S-13).
 - Admin header: "View site" opens `/` in a new tab; Logout → S-10.
 
@@ -125,6 +127,10 @@ The chapter order is fixed; no extra chapters are allowed. Each chapter is one s
 
 H1 + static text from the i18n dictionary: what is tracked (GA4, anonymous, only with permission), the cookies used (a reader-friendly version of the G4 table), the `rr-theme` storage in the browser, the CV PDF as a static file with no tracking other than the `cv_download` event with consent, how to change the choice (a "Cookie settings" button that opens O-03), contact email. No dynamic data.
 
+### S-05 Basabasi privacy (`/basabasi/privacy`, `/id/basabasi/privacy`)
+
+G2 shell (footer without a back link). H1 `[basabasiPrivacy.title]`, updated date, intro, then sections in this order: What we collect · What stays on your phone (a `<ul>` of 4 items) · Premium purchase · Analytics, ads and third parties · Children · This website (link to S-03 in the same locale) · Changes to this policy · Contact (plain `mailto:hello@rifaldiradya.com`, not one of the 4 funnel kinds). Same layout as S-03; no Cookie settings button in the body, no dynamic data. `/basabasi` itself has no page (S-04).
+
 ### S-04 Not found
 
 HTTP status 404. The locale follows the path prefix (`/id/xyz` → ID version). Content: H1 `[notFound.title]` "This page doesn't exist", one sentence, buttons to S-01 and S-02. The bar and footer still show (v2 style). `noindex`.
@@ -138,7 +144,7 @@ O-01..O-03 appear on every public screen and never in the admin; O-04 is in the 
 ### O-01 Language toggle
 
 - Display: two text buttons, EN and ID, separated by a thin line; the active one uses the accent style and gets `aria-current`. The group has `aria-label` Language.
-- Click on the inactive language: set `lang_pref`, send the `language_switch` event (with consent), navigate to the matching path: `/` ↔ `/id`, `/work` ↔ `/id/work`, `/privacy` ↔ `/id/privacy`; the hash anchor is carried along (`/#work` → `/id#work`). From S-04 → the homepage of the target locale.
+- Click on the inactive language: set `lang_pref`, send the `language_switch` event (with consent), navigate to the matching path: `/` ↔ `/id`, `/work` ↔ `/id/work`, `/privacy` ↔ `/id/privacy`, `/basabasi/privacy` ↔ `/id/basabasi/privacy`; the hash anchor is carried along (`/#work` → `/id#work`). From S-04 → the homepage of the target locale.
 - Click on the language that is already active: nothing happens.
 - The toggle is a real `<a href>` link (can open in a new tab, can be crawled), not a JS-only button.
 
