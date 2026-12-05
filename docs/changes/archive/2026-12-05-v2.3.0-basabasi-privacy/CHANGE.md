@@ -4,7 +4,7 @@ app: rifaldiradya.com
 tier: full
 bump: minor
 base_version: 2.2.0
-status: in-progress
+status: done
 date: 2026-12-05
 ---
 
