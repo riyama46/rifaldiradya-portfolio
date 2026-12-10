@@ -7,7 +7,7 @@ vi.mock("@/lib/projects/queries", () => ({
 const { default: sitemap } = await import("@/app/sitemap");
 
 describe("sitemap (PRD section 9)", () => {
-  it("lists the 8 public URLs, including the Basabasi privacy pages with their own lastmod", async () => {
+  it("lists the 10 public URLs, including the app privacy pages with their own lastmod", async () => {
     const entries = await sitemap();
     const urls = entries.map((entry) => entry.url.replace("https://rifaldiradya.com", ""));
     expect(urls).toEqual([
@@ -19,6 +19,8 @@ describe("sitemap (PRD section 9)", () => {
       "/id/privacy",
       "/basabasi/privacy",
       "/id/basabasi/privacy",
+      "/kartu-ngobrol/privacy",
+      "/id/kartu-ngobrol/privacy",
     ]);
 
     const basabasi = entries.find((entry) => entry.url.endsWith("/id/basabasi/privacy"));

@@ -112,6 +112,8 @@ describe("altPath", () => {
     ["/id/privacy", "", "en", "/privacy"],
     ["/basabasi/privacy", "", "id", "/id/basabasi/privacy"],
     ["/id/basabasi/privacy", "", "en", "/basabasi/privacy"],
+    ["/kartu-ngobrol/privacy", "", "id", "/id/kartu-ngobrol/privacy"],
+    ["/id/kartu-ngobrol/privacy", "", "en", "/kartu-ngobrol/privacy"],
     ["/basabasi", "", "id", "/id"],
     ["/", "#work", "id", "/id#work"],
     ["/id", "#work", "en", "/#work"],
