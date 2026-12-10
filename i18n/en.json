@@ -269,6 +269,7 @@
     "deviceIntro": "So the cards don’t repeat and your settings stay put, the app saves a few things in its own storage on your device:",
     "deviceItems": [
       "which cards have already been drawn;",
+      "which cards you saved as favourites;",
       "how you arranged and mixed the card boxes;",
       "your settings (vibration and flip sound) and whether you have seen the hints;",
       "whether the full card set has been bought."

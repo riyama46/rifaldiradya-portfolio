@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+### Fixed
+
+- Kartu Ngobrol privacy policy (EN and ID): the list of what stays on the phone now names saved favourite cards, which app v1.1.0 adds.
+
 ## [2.3.1] - 2026-12-05
 
 ### Fixed
