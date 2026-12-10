@@ -19,13 +19,14 @@ async function lastProjectUpdate(): Promise<Date | undefined> {
 
 const day = (date: string) => new Date(`${date}T00:00:00Z`);
 
-/** PRD section 9: the 8 public URLs, each with hreflang alternates (en, id, x-default). */
+/** PRD section 9: the 10 public URLs, each with hreflang alternates (en, id, x-default). */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const origin = siteOrigin();
   const projectsUpdated = await lastProjectUpdate();
   const staticUpdated: Record<string, Date> = {
     "/privacy": day(siteConfig.privacyUpdated),
     "/basabasi/privacy": day(siteConfig.basabasiPrivacyUpdated),
+    "/kartu-ngobrol/privacy": day(siteConfig.kartuNgobrolPrivacyUpdated),
   };
 
   return publicRoutes.flatMap((path) =>

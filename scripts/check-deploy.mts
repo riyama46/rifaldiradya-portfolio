@@ -38,7 +38,10 @@ for (const [path, status] of [
   ["/id/privacy", 200],
   ["/basabasi/privacy", 200],
   ["/id/basabasi/privacy", 200],
+  ["/kartu-ngobrol/privacy", 200],
+  ["/id/kartu-ngobrol/privacy", 200],
   ["/basabasi", 404],
+  ["/kartu-ngobrol", 404],
   ["/this-page-does-not-exist", 404],
 ] as const) {
   const response = await get(path);
@@ -114,8 +117,8 @@ check(
 const sitemap = await (await get("/sitemap.xml")).text();
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 check(
-  "sitemap.xml has 8 URLs on this origin",
-  locs.length === 8 && locs.every((loc) => loc.startsWith(origin)),
+  "sitemap.xml has 10 URLs on this origin",
+  locs.length === 10 && locs.every((loc) => loc.startsWith(origin)),
   `${locs.length} URLs`,
 );
 
