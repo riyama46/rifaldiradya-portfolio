@@ -271,7 +271,8 @@
       "which cards have already been drawn;",
       "which cards you saved as favourites;",
       "how you arranged and mixed the card boxes;",
-      "your settings (vibration and flip sound) and whether you have seen the hints;",
+      "cards you write yourself (their text stays only on your phone);",
+      "your settings (vibration, flip sound and card depth level) and whether you have seen the hints;",
       "whether the full card set has been bought."
     ],
     "deviceOutro": "This data is not sent to us or anyone else. If your phone's backup is on, Android or iOS may include it in the backup to your own Google or iCloud account, as with any other app. Uninstalling the app or clearing its data deletes all of it from your phone.",

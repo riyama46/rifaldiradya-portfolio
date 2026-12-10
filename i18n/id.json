@@ -283,7 +283,8 @@
       "kartu yang sudah keluar;",
       "kartu yang kamu simpan sebagai favorit;",
       "susunan dan campuran kotak kartu kamu;",
-      "setelan kamu (getar dan suara flip) dan apakah petunjuk sudah dilihat;",
+      "kartu yang kamu tulis sendiri (teksnya hanya ada di HP kamu);",
+      "setelan kamu (getar, suara flip, dan level kedalaman kartu) dan apakah petunjuk sudah dilihat;",
       "apakah semua kartu sudah dibeli."
     ],
     "deviceOutro": "Data ini tidak dikirim ke kami atau siapa pun. Kalau backup HP kamu aktif, Android atau iOS bisa ikut mencadangkannya ke akun Google atau iCloud kamu sendiri, sama seperti data app lain. Menghapus app atau menghapus data app akan menghapus semuanya dari HP kamu.",
