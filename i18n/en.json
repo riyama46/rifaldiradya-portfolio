@@ -42,6 +42,10 @@
     "basabasiPrivacy": {
       "title": "Basabasi: The Game Privacy Policy",
       "description": "Privacy policy for the Basabasi: The Game mobile app: no personal data collected, everything stays on your phone, no ads or analytics."
+    },
+    "kartuNgobrolPrivacy": {
+      "title": "Kartu Ngobrol: Lebih Dekat Privacy Policy",
+      "description": "Privacy policy for the Kartu Ngobrol mobile app: no personal data collected, everything stays on your phone, no ads or analytics."
     }
   },
   "work": {
@@ -247,6 +251,35 @@
     "thirdBody": "None. The app has no analytics, no ads and no tracking, and it shares no data with third parties.",
     "childrenTitle": "Children",
     "childrenBody": "The app collects no personal data from anyone, children included.",
+    "websiteTitle": "This website",
+    "websiteBody": "This page is on rifaldiradya.com. How the website itself uses cookies and analytics is explained in {link}.",
+    "websiteLink": "the website’s privacy policy",
+    "changeTitle": "Changes to this policy",
+    "changeBody": "If the app ever starts collecting data, this page will be updated before that version is released, and the date at the top will change.",
+    "contactTitle": "Contact",
+    "contactBody": "Questions about this policy: {email}."
+  },
+  "kartuNgobrolPrivacy": {
+    "title": "Kartu Ngobrol: Lebih Dekat Privacy Policy",
+    "updated": "Last updated: 10 December 2026",
+    "intro": "Kartu Ngobrol: Lebih Dekat is a conversation card app by Anyam Studio (Rifaldi Radya Pratama) for Android and iOS. It collects no personal data. This page explains what the app keeps on your phone and what it never sends anywhere.",
+    "collectTitle": "What we collect",
+    "collectBody": "Nothing. The app has no account or login and no server of its own. We don’t receive your name, contacts, location, device ID or anything you talk about. The app doesn’t use the microphone or the camera.",
+    "deviceTitle": "What stays on your phone",
+    "deviceIntro": "So the cards don’t repeat and your settings stay put, the app saves a few things in its own storage on your device:",
+    "deviceItems": [
+      "which cards have already been drawn;",
+      "how you arranged and mixed the card boxes;",
+      "your settings (vibration and flip sound) and whether you have seen the hints;",
+      "whether the full card set has been bought."
+    ],
+    "deviceOutro": "This data is not sent to us or anyone else. If your phone's backup is on, Android or iOS may include it in the backup to your own Google or iCloud account, as with any other app. Uninstalling the app or clearing its data deletes all of it from your phone.",
+    "purchaseTitle": "Buying the full set",
+    "purchaseBody": "“Buka semua kartu” (open all cards) is a one-time purchase handled entirely by Google Play or the App Store, under their own privacy policies. We never see your card or payment details. The app only saves on your phone that the full set is open, and asks the store again when you restore a purchase.",
+    "thirdTitle": "Analytics, ads and third parties",
+    "thirdBody": "None. The app has no analytics, no ads and no tracking, and it shares no data with third parties.",
+    "childrenTitle": "Children",
+    "childrenBody": "The app is not directed at children under 13, and it collects no personal data from anyone.",
     "websiteTitle": "This website",
     "websiteBody": "This page is on rifaldiradya.com. How the website itself uses cookies and analytics is explained in {link}.",
     "websiteLink": "the website’s privacy policy",
