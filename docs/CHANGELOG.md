@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 ### Fixed
 
 - Kartu Ngobrol privacy policy (EN and ID): the list of what stays on the phone now names saved favourite cards, which app v1.1.0 adds.
+- Kartu Ngobrol privacy policy (EN and ID): the list also names cards the player writes themselves (app v1.3.0) and the card depth level setting (app v1.2.0). The e2e check counts the six list items.
 
 ## [2.3.1] - 2026-12-05
 
