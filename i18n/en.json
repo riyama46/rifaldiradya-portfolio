@@ -45,7 +45,7 @@
     },
     "kartuNgobrolPrivacy": {
       "title": "Kartu Ngobrol: Lebih Dekat Privacy Policy",
-      "description": "Privacy policy for the Kartu Ngobrol mobile app: no personal data collected, everything stays on your phone, no ads or analytics."
+      "description": "Privacy policy for the Kartu Ngobrol app: no account or analytics, your data stays on your phone, one small non-personalised AdMob ad until you buy."
     }
   },
   "work": {
@@ -261,8 +261,8 @@
   },
   "kartuNgobrolPrivacy": {
     "title": "Kartu Ngobrol: Lebih Dekat Privacy Policy",
-    "updated": "Last updated: 11 December 2026",
-    "intro": "Kartu Ngobrol: Lebih Dekat is a conversation card app by Anyam Studio (Rifaldi Radya Pratama) for Android and iOS. It collects no personal data. This page explains what the app keeps on your phone and what it never sends anywhere.",
+    "updated": "Last updated: 11 December 2026 (small ad, from version 1.8.0)",
+    "intro": "Kartu Ngobrol: Lebih Dekat is a conversation card app by Anyam Studio (Rifaldi Radya Pratama) for Android and iOS. We ourselves collect no personal data. This page explains what the app keeps on your phone, and the one part that involves someone else: a small ad from Google AdMob.",
     "collectTitle": "What we collect",
     "collectBody": "Nothing. The app has no account or login and no server of its own. We don’t receive your name, contacts, location, device ID or anything you talk about. The app doesn’t use the microphone or the camera.",
     "deviceTitle": "What stays on your phone",
@@ -273,20 +273,20 @@
       "how you arranged and mixed the card boxes;",
       "cards you write yourself (their text stays only on your phone);",
       "your settings (language, vibration, flip sound and card depth level) and whether you have seen the hints;",
-      "whether the full card set has been bought."
+      "which cards or themes you bought."
     ],
     "deviceOutro": "This data is not sent to us or anyone else. If your phone's backup is on, Android or iOS may include it in the backup to your own Google or iCloud account, as with any other app. Uninstalling the app or clearing its data deletes all of it from your phone.",
-    "purchaseTitle": "Buying the full set",
-    "purchaseBody": "“Unlock all cards” (“Buka semua kartu” in Indonesian) is a one-time purchase handled entirely by Google Play or the App Store, under their own privacy policies. We never see your card or payment details. The app only saves on your phone that the full set is open, and asks the store again when you restore a purchase.",
-    "thirdTitle": "Analytics, ads and third parties",
-    "thirdBody": "None. The app has no analytics, no ads and no tracking, and it shares no data with third parties.",
+    "purchaseTitle": "Buying cards and themes",
+    "purchaseBody": "“Unlock all cards” (“Buka semua kartu” in Indonesian) and each extra theme are one-time purchases handled entirely by Google Play or the App Store, under their own privacy policies. We never see your card or payment details. The app only saves on your phone what you bought, and asks the store again when you restore a purchase.",
+    "thirdTitle": "Ads, analytics and third parties",
+    "thirdBody": "From version 1.8.0, until you buy any cards or theme, the theme screen shows one small banner ad from Google AdMob. No ad appears while you play, on a card, or after you buy. The ad is not personalised and is limited to suitable content (PG rating). To serve the ad, measure it and prevent fraud, the Google Mobile Ads SDK collects your phone's advertising ID, IP address and device information and sends them to Google under Google's Privacy Policy (policies.google.com/privacy). We never receive that data. You can reset or delete your advertising ID in your phone's settings. Apart from that, the app has no analytics, no tracking, and shares no data with third parties.",
     "childrenTitle": "Children",
     "childrenBody": "The app is not directed at children under 13, and it collects no personal data from anyone.",
     "websiteTitle": "This website",
     "websiteBody": "This page is on rifaldiradya.com. How the website itself uses cookies and analytics is explained in {link}.",
     "websiteLink": "the website’s privacy policy",
     "changeTitle": "Changes to this policy",
-    "changeBody": "If the app ever starts collecting data, this page will be updated before that version is released, and the date at the top will change.",
+    "changeBody": "If the app ever starts collecting new data, this page will be updated before that version is released, and the date at the top will change.",
     "contactTitle": "Contact",
     "contactBody": "Questions about this policy: {email}."
   },
