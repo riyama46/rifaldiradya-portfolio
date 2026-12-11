@@ -273,7 +273,7 @@
   },
   "kartuNgobrolPrivacy": {
     "title": "Kebijakan Privasi Kartu Ngobrol: Lebih Dekat",
-    "updated": "Terakhir diperbarui: 10 Desember 2026",
+    "updated": "Terakhir diperbarui: 11 Desember 2026",
     "intro": "Kartu Ngobrol: Lebih Dekat adalah app kartu obrolan dari Anyam Studio (Rifaldi Radya Pratama) untuk Android dan iOS. App ini tidak mengumpulkan data pribadi apa pun. Halaman ini menjelaskan apa saja yang disimpan app di HP kamu, dan apa yang tidak pernah dikirim ke mana pun.",
     "collectTitle": "Data yang kami kumpulkan",
     "collectBody": "Tidak ada. App ini tidak punya akun, login, atau server sendiri. Kami tidak menerima nama, kontak, lokasi, ID perangkat, atau apa pun yang kamu obrolkan. App ini juga tidak memakai mikrofon atau kamera.",
@@ -284,7 +284,7 @@
       "kartu yang kamu simpan sebagai favorit;",
       "susunan dan campuran kotak kartu kamu;",
       "kartu yang kamu tulis sendiri (teksnya hanya ada di HP kamu);",
-      "setelan kamu (getar, suara flip, dan level kedalaman kartu) dan apakah petunjuk sudah dilihat;",
+      "setelan kamu (bahasa, getar, suara flip, dan level kedalaman kartu) dan apakah petunjuk sudah dilihat;",
       "apakah semua kartu sudah dibeli."
     ],
     "deviceOutro": "Data ini tidak dikirim ke kami atau siapa pun. Kalau backup HP kamu aktif, Android atau iOS bisa ikut mencadangkannya ke akun Google atau iCloud kamu sendiri, sama seperti data app lain. Menghapus app atau menghapus data app akan menghapus semuanya dari HP kamu.",

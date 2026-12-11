@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+## [2.4.4] - 2026-12-11
+
+### Fixed
+
+- Kartu Ngobrol privacy policy (EN and ID): the settings item also names the language (app v1.6.0 adds English and a language choice), and the English page calls the purchase “Unlock all cards”, as the English app does. Date: 11 December 2026.
+
 ## [2.4.3] - 2026-12-11
 
 ### Security

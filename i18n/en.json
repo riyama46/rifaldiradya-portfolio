@@ -261,7 +261,7 @@
   },
   "kartuNgobrolPrivacy": {
     "title": "Kartu Ngobrol: Lebih Dekat Privacy Policy",
-    "updated": "Last updated: 10 December 2026",
+    "updated": "Last updated: 11 December 2026",
     "intro": "Kartu Ngobrol: Lebih Dekat is a conversation card app by Anyam Studio (Rifaldi Radya Pratama) for Android and iOS. It collects no personal data. This page explains what the app keeps on your phone and what it never sends anywhere.",
     "collectTitle": "What we collect",
     "collectBody": "Nothing. The app has no account or login and no server of its own. We don’t receive your name, contacts, location, device ID or anything you talk about. The app doesn’t use the microphone or the camera.",
@@ -272,12 +272,12 @@
       "which cards you saved as favourites;",
       "how you arranged and mixed the card boxes;",
       "cards you write yourself (their text stays only on your phone);",
-      "your settings (vibration, flip sound and card depth level) and whether you have seen the hints;",
+      "your settings (language, vibration, flip sound and card depth level) and whether you have seen the hints;",
       "whether the full card set has been bought."
     ],
     "deviceOutro": "This data is not sent to us or anyone else. If your phone's backup is on, Android or iOS may include it in the backup to your own Google or iCloud account, as with any other app. Uninstalling the app or clearing its data deletes all of it from your phone.",
     "purchaseTitle": "Buying the full set",
-    "purchaseBody": "“Buka semua kartu” (open all cards) is a one-time purchase handled entirely by Google Play or the App Store, under their own privacy policies. We never see your card or payment details. The app only saves on your phone that the full set is open, and asks the store again when you restore a purchase.",
+    "purchaseBody": "“Unlock all cards” (“Buka semua kartu” in Indonesian) is a one-time purchase handled entirely by Google Play or the App Store, under their own privacy policies. We never see your card or payment details. The app only saves on your phone that the full set is open, and asks the store again when you restore a purchase.",
     "thirdTitle": "Analytics, ads and third parties",
     "thirdBody": "None. The app has no analytics, no ads and no tracking, and it shares no data with third parties.",
     "childrenTitle": "Children",
