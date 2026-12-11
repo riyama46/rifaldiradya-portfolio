@@ -135,7 +135,7 @@ G2 shell (footer without a back link). H1 `[basabasiPrivacy.title]`, updated dat
 
 ### S-06 Kartu Ngobrol privacy (`/kartu-ngobrol/privacy`, `/id/kartu-ngobrol/privacy`)
 
-Same layout and component as S-05 (`components/site/AppPrivacy.tsx`), copy from `[kartuNgobrolPrivacy.*]`. Sections in this order: What we collect · What stays on your phone (a `<ul>` of 6 items: drawn cards, favourites, card box arrangement, cards the player writes, settings incl. card depth level, purchase state) · Buying the full set · Analytics, ads and third parties · Children · This website (link to S-03 in the same locale) · Changes to this policy · Contact (plain `mailto:anyamstudio.id@gmail.com`). `/kartu-ngobrol` itself has no page (S-04).
+Same layout and component as S-05 (`components/site/AppPrivacy.tsx`), copy from `[kartuNgobrolPrivacy.*]`. Sections in this order: What we collect · What stays on your phone (a `<ul>` of 6 items: drawn cards, favourites, card box arrangement, cards the player writes, settings incl. card depth level and language, purchase state) · Buying the full set · Analytics, ads and third parties · Children · This website (link to S-03 in the same locale) · Changes to this policy · Contact (plain `mailto:anyamstudio.id@gmail.com`). `/kartu-ngobrol` itself has no page (S-04).
 
 ### S-04 Not found
 
