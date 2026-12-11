@@ -45,7 +45,7 @@
     },
     "kartuNgobrolPrivacy": {
       "title": "Kebijakan Privasi Kartu Ngobrol: Lebih Dekat",
-      "description": "Kebijakan privasi app Kartu Ngobrol: tidak ada data pribadi yang dikumpulkan, semuanya tetap di HP kamu, tanpa iklan dan tanpa analytics."
+      "description": "Kebijakan privasi app Kartu Ngobrol: tanpa akun dan analytics, data main tetap di HP kamu, satu iklan kecil Google AdMob yang tidak dipersonalisasi sampai kamu membeli."
     }
   },
   "work": {
@@ -273,8 +273,8 @@
   },
   "kartuNgobrolPrivacy": {
     "title": "Kebijakan Privasi Kartu Ngobrol: Lebih Dekat",
-    "updated": "Terakhir diperbarui: 11 Desember 2026",
-    "intro": "Kartu Ngobrol: Lebih Dekat adalah app kartu obrolan dari Anyam Studio (Rifaldi Radya Pratama) untuk Android dan iOS. App ini tidak mengumpulkan data pribadi apa pun. Halaman ini menjelaskan apa saja yang disimpan app di HP kamu, dan apa yang tidak pernah dikirim ke mana pun.",
+    "updated": "Terakhir diperbarui: 11 Desember 2026 (iklan kecil, mulai versi 1.8.0)",
+    "intro": "Kartu Ngobrol: Lebih Dekat adalah app kartu obrolan dari Anyam Studio (Rifaldi Radya Pratama) untuk Android dan iOS. Kami sendiri tidak mengumpulkan data pribadi apa pun. Halaman ini menjelaskan apa saja yang disimpan app di HP kamu, dan satu-satunya bagian yang melibatkan pihak lain: iklan kecil dari Google AdMob.",
     "collectTitle": "Data yang kami kumpulkan",
     "collectBody": "Tidak ada. App ini tidak punya akun, login, atau server sendiri. Kami tidak menerima nama, kontak, lokasi, ID perangkat, atau apa pun yang kamu obrolkan. App ini juga tidak memakai mikrofon atau kamera.",
     "deviceTitle": "Yang tersimpan di HP kamu",
@@ -285,20 +285,20 @@
       "susunan dan campuran kotak kartu kamu;",
       "kartu yang kamu tulis sendiri (teksnya hanya ada di HP kamu);",
       "setelan kamu (bahasa, getar, suara flip, dan level kedalaman kartu) dan apakah petunjuk sudah dilihat;",
-      "apakah semua kartu sudah dibeli."
+      "kartu atau tema apa saja yang sudah dibeli."
     ],
     "deviceOutro": "Data ini tidak dikirim ke kami atau siapa pun. Kalau backup HP kamu aktif, Android atau iOS bisa ikut mencadangkannya ke akun Google atau iCloud kamu sendiri, sama seperti data app lain. Menghapus app atau menghapus data app akan menghapus semuanya dari HP kamu.",
-    "purchaseTitle": "Pembelian semua kartu",
-    "purchaseBody": "“Buka semua kartu” adalah pembelian sekali bayar yang sepenuhnya ditangani Google Play atau App Store, sesuai kebijakan privasi mereka masing-masing. Kami tidak pernah melihat data kartu atau pembayaran kamu. App hanya menyimpan di HP kamu bahwa semua kartu sudah terbuka, dan bertanya lagi ke store saat kamu memulihkan pembelian.",
-    "thirdTitle": "Analytics, iklan, dan pihak ketiga",
-    "thirdBody": "Tidak ada. App ini tidak memakai analytics, tidak menampilkan iklan, tidak melacak, dan tidak membagikan data ke pihak ketiga.",
+    "purchaseTitle": "Pembelian kartu dan tema",
+    "purchaseBody": "“Buka semua kartu” dan setiap tema tambahan adalah pembelian sekali bayar yang sepenuhnya ditangani Google Play atau App Store, sesuai kebijakan privasi mereka masing-masing. Kami tidak pernah melihat data kartu atau pembayaran kamu. App hanya menyimpan di HP kamu apa yang sudah dibeli, dan bertanya lagi ke store saat kamu memulihkan pembelian.",
+    "thirdTitle": "Iklan, analytics, dan pihak ketiga",
+    "thirdBody": "Mulai versi 1.8.0, selama kamu belum membeli kartu atau tema apa pun, layar pilih tema menampilkan satu banner iklan kecil dari Google AdMob. Iklan tidak muncul saat bermain, di kartu, atau setelah kamu membeli. Iklannya tidak dipersonalisasi dan dibatasi untuk konten yang pantas (rating PG). Untuk menayangkan iklan, mengukurnya, dan mencegah penipuan, SDK Google Mobile Ads mengumpulkan ID iklan HP, alamat IP, dan informasi perangkat, lalu mengirimkannya ke Google sesuai Kebijakan Privasi Google (policies.google.com/privacy). Kami tidak menerima data itu. Kamu bisa mereset atau menghapus ID iklan di setelan HP. Selain itu, app tidak memakai analytics, tidak melacak, dan tidak membagikan data ke pihak ketiga.",
     "childrenTitle": "Anak-anak",
     "childrenBody": "App ini tidak ditujukan untuk anak di bawah 13 tahun, dan tidak mengumpulkan data pribadi dari siapa pun.",
     "websiteTitle": "Situs ini",
     "websiteBody": "Halaman ini ada di rifaldiradya.com. Cara situs ini sendiri memakai cookie dan analytics dijelaskan di {link}.",
     "websiteLink": "kebijakan privasi situs",
     "changeTitle": "Perubahan kebijakan",
-    "changeBody": "Kalau suatu saat app mulai mengumpulkan data, halaman ini akan diperbarui sebelum versi tersebut dirilis, dan tanggal di atas ikut berubah.",
+    "changeBody": "Kalau suatu saat app mulai mengumpulkan data baru, halaman ini akan diperbarui sebelum versi tersebut dirilis, dan tanggal di atas ikut berubah.",
     "contactTitle": "Kontak",
     "contactBody": "Pertanyaan tentang kebijakan ini: {email}."
   },
