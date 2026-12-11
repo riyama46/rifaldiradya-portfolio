@@ -2,10 +2,10 @@
 doc: SDD
 app: rifaldiradya.com
 tier: full
-version: 2.3.0
+version: 2.4.3
 status: current
-last_updated: 2026-12-05
-last_change: changes/archive/2026-12-05-v2.3.0-basabasi-privacy
+last_updated: 2026-12-11
+last_change: changes/archive/2026-12-11-v2.4.0-kartu-ngobrol-privacy
 ---
 
 # SDD — rifaldiradya.com v2
@@ -120,7 +120,8 @@ Public GitHub repo, one production branch `main`. The structure below must be fo
 │  │  ├─ page.tsx              # S-01
 │  │  ├─ work/page.tsx         # S-02
 │  │  ├─ privacy/page.tsx      # S-03
-│  │  └─ basabasi/privacy/page.tsx # S-05 (no basabasi/page.tsx: /basabasi is a 404)
+│  │  ├─ basabasi/privacy/page.tsx # S-05 (no basabasi/page.tsx: /basabasi is a 404)
+│  │  └─ kartu-ngobrol/privacy/page.tsx # S-06 (no kartu-ngobrol/page.tsx: a 404)
 │  ├─ global-not-found.tsx     # S-04 for every unknown path; locale from the x-locale header (proxy)
 │  ├─ admin/                   # admin root layout (G3), separate
 │  │  ├─ layout.tsx
@@ -221,7 +222,7 @@ There is no logic in the proxy that reads `Accept-Language`, IP or `lang_pref` (
 | Route | Mode | Detail |
 | --- | --- | --- |
 | `/[lang]`, `/[lang]/work` | Static (ISR) | The homepage calls `getPublishedProjects()` and `getSiteSettings()` (photo, availability) once, then derives Selected work (`show_on_home`, max. 5) in memory; Work uses the full list. `export const revalidate = 60` + `expireTime: 120` in `next.config.ts` (header `s-maxage=60, stale-while-revalidate=60`, D-39) as a safety net + on-demand revalidation when the admin saves (API-03/04/05/08/09). The Hostinger CDN is not purged by `revalidatePath`, so a stale copy lasts at most ~2 minutes |
-| `/[lang]/privacy`, `/[lang]/basabasi/privacy`, not-found | Fully static | No data |
+| `/[lang]/privacy`, `/[lang]/basabasi/privacy`, `/[lang]/kartu-ngobrol/privacy`, not-found | Fully static | No data |
 | `sitemap.ts`, `robots.ts` | Static (ISR 300 s) | `lastmod` from `max(updated_at)` |
 | `/admin/*` | Dynamic | Always reads the session and the latest data; never cached |
 | `/api/admin/*` | Dynamic | Route handlers, Node.js runtime |
@@ -275,7 +276,7 @@ The CSP stays the same for v2 (self-hosted font, no new hosts; the inline theme 
 - `lib/seo/metadata.ts` → `buildMetadata({ lang, path, page, dict })` (v2 meta in the `seo.*` dictionary, PRD section 9) used by every `generateMetadata`. It produces: `title`, `description`, `alternates.canonical` (absolute URL of the page itself), `alternates.languages` (`en`, `id`, `x-default` → EN), `openGraph` (title, description, url, `locale` en\_US/id\_ID, `alternateLocale`, an OG image per language 1200 × 630 in `/public/og/`), `twitter` (summary\_large\_image).
 - `metadataBase = new URL(SITE_URL)`; `SITE_URL` = `https://rifaldiradya.com` (canonical non-www, approved Sep 28, 2026). The www → non-www redirect is handled by `proxy.ts` rule 1 (section 5); DNS still needs a `www` record pointing to the same app so www requests reach the proxy. Every canonical, hreflang, sitemap, OG `url` and JSON-LD uses the non-www version.
 - `lib/seo/jsonld.ts` → `homeJsonLd(lang, origin)` (Person: `jobTitle` HR Automation Engineer, no `worksFor` (D-41), `knowsAbout`, `sameAs` LinkedIn + GitHub when filled in; WebSite) and `workJsonLd(...)` (CollectionPage + ItemList; projects without `live_url` use the case URL `…/work#case-<slug>`); rendered as `<script type="application/ld+json">` in a Server Component (not added via client JS), so it is visible in the initial HTML.
-- `app/sitemap.ts`: 8 URLs (home, work, privacy, Basabasi privacy × 2 languages, from `publicRoutes` in `i18n/index.ts`), each with `alternates.languages`, `lastModified` (privacy pages: `siteConfig.privacyUpdated` / `basabasiPrivacyUpdated`).
+- `app/sitemap.ts`: 10 URLs (home, work, privacy, Basabasi privacy, Kartu Ngobrol privacy × 2 languages, from `publicRoutes` in `i18n/index.ts`), each with `alternates.languages`, `lastModified` (privacy pages: `siteConfig.privacyUpdated` / `basabasiPrivacyUpdated` / `kartuNgobrolPrivacyUpdated`).
 - `app/robots.ts`: allow `/`, disallow `/admin` and `/api`, `sitemap: SITE_URL/sitemap.xml`. No special block for AI crawlers (allowed). **Only when `SITE_URL` = `https://rifaldiradya.com`**; other deployments (devstaging, local) get `Disallow: /` and every page `noindex` (`isIndexable()` in `lib/seo/metadata.ts`).
 - Static pages, the sitemap and robots use `SITE_URL` **at build time** (then updated by revalidation within ≤ 5 minutes). That is why the Phase 4 step "change `SITE_URL`, then redeploy" is required: the redeploy rebuilds with the main domain.
 - Admin: `metadata.robots = { index: false, follow: false }` + the header from the proxy.

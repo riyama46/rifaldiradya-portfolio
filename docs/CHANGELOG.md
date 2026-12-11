@@ -4,10 +4,38 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+## [2.4.3] - 2026-12-11
+
+### Security
+
+- `mysql2` 3.24.6 → 3.26.6: fixes the critical SQL injection on non-UTF-8 charsets (GHSA-jxvc-9hcf-fw42) and the other nine mysql2 advisories from the Hostinger scan, the last of which needs 3.26.5. Since 3.26.0 mysql2 will not fetch the server's RSA key over plain TCP, so the MySQL 8.4 CI job first logs in once over TLS and local `docker-compose.yml` creates its user with `mysql_native_password`. Production (MariaDB) is unaffected.
+- Lockfile-only updates of dev tooling: `cross-spawn` 7.1.2, `flatted` 3.6.1, `js-yaml` 4.3.3, `minimatch` 11.0.12 and `typescript-eslint` 8.75.0. `esbuild` 0.18.20 / 0.25.12 stay: both come from `drizzle-kit` (dev only, already the latest), and newer esbuild would mean overriding its pinned range.
+
+## [2.4.2] - 2026-12-10
+
+### Fixed
+
+- Kartu Ngobrol privacy policy (EN and ID): the list also names cards the player writes themselves (app v1.3.0) and the card depth level setting (app v1.2.0). The e2e check counts the six list items.
+
+## [2.4.1] - 2026-12-10
+
 ### Fixed
 
 - Kartu Ngobrol privacy policy (EN and ID): the list of what stays on the phone now names saved favourite cards, which app v1.1.0 adds.
-- Kartu Ngobrol privacy policy (EN and ID): the list also names cards the player writes themselves (app v1.3.0) and the card depth level setting (app v1.2.0). The e2e check counts the six list items.
+
+## [2.4.0] - 2026-12-10
+
+Privacy policy page for the Kartu Ngobrol: Lebih Dekat mobile app. Details: `docs/changes/archive/2026-12-11-v2.4.0-kartu-ngobrol-privacy/CHANGE.md`.
+
+### Added
+
+- S-06 at `/kartu-ngobrol/privacy` and `/id/kartu-ngobrol/privacy`: the app's privacy policy in EN and ID (no personal data collected, local-only storage, store-handled one-time purchase, no analytics or ads), required by Google Play. Both URLs are in the sitemap (now 10 URLs) with their own `lastmod`; the language toggle maps them to each other. `/kartu-ngobrol` stays a 404.
+
+### Changed
+
+- S-05 and S-06 share `components/site/AppPrivacy.tsx`; S-05 looks and reads the same.
+- `check-deploy.mts` also expects the two Kartu Ngobrol privacy URLs (200) and `/kartu-ngobrol` (404).
+- Specs (`docs/specs/`) bumped to 2.4.3; the 2.4.0 change is merged into them and archived on release.
 
 ## [2.3.1] - 2026-12-05
 

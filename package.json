@@ -1,6 +1,6 @@
 {
   "name": "rifaldiradya-portfolio",
-  "version": "2.3.0",
+  "version": "2.4.3",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -27,7 +27,7 @@
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "drizzle-orm": "^0.45.4",
-    "mysql2": "^3.24.6",
+    "mysql2": "^3.26.6",
     "next": "16.4.5",
     "react": "19.3.1",
     "react-dom": "19.3.1",

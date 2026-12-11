@@ -4,7 +4,15 @@ services:
   db:
     image: mysql:8.4
     restart: unless-stopped
-    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    # mysql2 >= 3.26 refuses to fetch the RSA key for caching_sha2_password over plain TCP, so the
+    # local user gets mysql_native_password, like Hostinger's MariaDB. Applies to a new volume only.
+    command:
+      [
+        "--character-set-server=utf8mb4",
+        "--collation-server=utf8mb4_unicode_ci",
+        "--mysql-native-password=ON",
+        "--authentication-policy=mysql_native_password",
+      ]
     environment:
       MYSQL_DATABASE: portfolio
       MYSQL_USER: portfolio
