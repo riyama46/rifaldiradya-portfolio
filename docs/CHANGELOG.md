@@ -4,6 +4,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+### Security
+
+- `mysql2` 3.24.6 → 3.26.6: fixes the critical SQL injection on non-UTF-8 charsets (GHSA-jxvc-9hcf-fw42) and the other nine mysql2 advisories from the Hostinger scan, the last of which needs 3.26.5. Since 3.26.0 mysql2 will not fetch the server's RSA key over plain TCP, so the MySQL 8.4 CI job first logs in once over TLS and local `docker-compose.yml` creates its user with `mysql_native_password`. Production (MariaDB) is unaffected.
+- Lockfile-only updates of dev tooling: `cross-spawn` 7.1.2, `flatted` 3.6.1, `js-yaml` 4.3.3, `minimatch` 11.0.12 and `typescript-eslint` 8.75.0. `esbuild` 0.18.20 / 0.25.12 stay: both come from `drizzle-kit` (dev only, already the latest), and newer esbuild would mean overriding its pinned range.
+
 ### Fixed
 
 - Kartu Ngobrol privacy policy (EN and ID): the list of what stays on the phone now names saved favourite cards, which app v1.1.0 adds.
