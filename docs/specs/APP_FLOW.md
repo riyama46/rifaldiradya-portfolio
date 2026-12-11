@@ -2,10 +2,10 @@
 doc: APP_FLOW
 app: rifaldiradya.com
 tier: full
-version: 2.3.0
+version: 2.4.3
 status: current
-last_updated: 2026-12-05
-last_change: changes/archive/2026-12-05-v2.3.0-basabasi-privacy
+last_updated: 2026-12-11
+last_change: changes/archive/2026-12-11-v2.4.0-kartu-ngobrol-privacy
 ---
 
 # App Flow Document — rifaldiradya.com v2
@@ -62,6 +62,7 @@ There are 10 public screens (5 per language), 5 admin screens and 4 overlays. Th
 | S-02 | `/work` | `/id/work` | Public | Static + revalidation | All published projects as case rows + group filter | F2, F3, F5 |
 | S-03 | `/privacy` | `/id/privacy` | Public | Static | Privacy & cookie policy | F8 |
 | S-05 | `/basabasi/privacy` | `/id/basabasi/privacy` | Public | Static | Privacy policy of the Basabasi: The Game mobile app (v2.3.0) | F8 |
+| S-06 | `/kartu-ngobrol/privacy` | `/id/kartu-ngobrol/privacy` | Public | Static | Privacy policy of the Kartu Ngobrol: Lebih Dekat mobile app (v2.4.0) | F8 |
 | S-04 | 404 (unknown path) | 404 under `/id/*` | Public | Static | Not found per language | F9 |
 | S-10 | `/admin/login` | — | Public (noindex) | Dynamic | Login form | F6 |
 | S-11 | `/admin` | — | Needs session | Dynamic | Project list | F7 |
@@ -95,6 +96,7 @@ Navigation not drawn so the diagram stays readable:
 - Selected work items in S-01 link to the case row in S-02; live site links in S-01 and S-02 go out to a new tab.
 - S-04 has buttons to S-01 and S-02.
 - S-05 links to S-03 ("This website" section). No screen links to S-05; its entry points are the Basabasi app's About screen, the store listings and the sitemap.
+- S-06 links to S-03 the same way. No screen links to S-06; its entry points are the Kartu Ngobrol app, its store listings and the sitemap.
 - S-12 and S-13 return to S-11 after Save, Cancel or Delete (S-13).
 - Admin header: "View site" opens `/` in a new tab; Logout → S-10.
 
@@ -131,6 +133,10 @@ H1 + static text from the i18n dictionary: what is tracked (GA4, anonymous, only
 
 G2 shell (footer without a back link). H1 `[basabasiPrivacy.title]`, updated date, intro, then sections in this order: What we collect · What stays on your phone (a `<ul>` of 4 items) · Premium purchase · Analytics, ads and third parties · Children · This website (link to S-03 in the same locale) · Changes to this policy · Contact (plain `mailto:hello@rifaldiradya.com`, not one of the 4 funnel kinds). Same layout as S-03; no Cookie settings button in the body, no dynamic data. `/basabasi` itself has no page (S-04).
 
+### S-06 Kartu Ngobrol privacy (`/kartu-ngobrol/privacy`, `/id/kartu-ngobrol/privacy`)
+
+Same layout and component as S-05 (`components/site/AppPrivacy.tsx`), copy from `[kartuNgobrolPrivacy.*]`. Sections in this order: What we collect · What stays on your phone (a `<ul>` of 6 items: drawn cards, favourites, card box arrangement, cards the player writes, settings incl. card depth level, purchase state) · Buying the full set · Analytics, ads and third parties · Children · This website (link to S-03 in the same locale) · Changes to this policy · Contact (plain `mailto:anyamstudio.id@gmail.com`). `/kartu-ngobrol` itself has no page (S-04).
+
 ### S-04 Not found
 
 HTTP status 404. The locale follows the path prefix (`/id/xyz` → ID version). Content: H1 `[notFound.title]` "This page doesn't exist", one sentence, buttons to S-01 and S-02. The bar and footer still show (v2 style). `noindex`.
@@ -144,7 +150,7 @@ O-01..O-03 appear on every public screen and never in the admin; O-04 is in the 
 ### O-01 Language toggle
 
 - Display: two text buttons, EN and ID, separated by a thin line; the active one uses the accent style and gets `aria-current`. The group has `aria-label` Language.
-- Click on the inactive language: set `lang_pref`, send the `language_switch` event (with consent), navigate to the matching path: `/` ↔ `/id`, `/work` ↔ `/id/work`, `/privacy` ↔ `/id/privacy`, `/basabasi/privacy` ↔ `/id/basabasi/privacy`; the hash anchor is carried along (`/#work` → `/id#work`). From S-04 → the homepage of the target locale.
+- Click on the inactive language: set `lang_pref`, send the `language_switch` event (with consent), navigate to the matching path: `/` ↔ `/id`, `/work` ↔ `/id/work`, `/privacy` ↔ `/id/privacy`, `/basabasi/privacy` ↔ `/id/basabasi/privacy`, `/kartu-ngobrol/privacy` ↔ `/id/kartu-ngobrol/privacy`; the hash anchor is carried along (`/#work` → `/id#work`). From S-04 → the homepage of the target locale.
 - Click on the language that is already active: nothing happens.
 - The toggle is a real `<a href>` link (can open in a new tab, can be crawled), not a JS-only button.
 

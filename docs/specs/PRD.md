@@ -2,10 +2,10 @@
 doc: PRD
 app: rifaldiradya.com
 tier: full
-version: 2.3.0
+version: 2.4.3
 status: current
-last_updated: 2026-12-05
-last_change: changes/archive/2026-12-05-v2.3.0-basabasi-privacy
+last_updated: 2026-12-11
+last_change: changes/archive/2026-12-11-v2.4.0-kartu-ngobrol-privacy
 ---
 
 # PRD — rifaldiradya.com Portfolio v2
@@ -94,7 +94,7 @@ Outside About, the employer appears as "a 13-company manufacturing group" / "gru
 
 ## 5. Information architecture & site map
 
-Public URLs: `/`, `/work`, `/privacy`, `/basabasi/privacy`, `/id`, `/id/work`, `/id/privacy`, `/id/basabasi/privacy`; admin `/admin/*`. EN lives at the root, ID under the `/id` prefix.
+Public URLs: `/`, `/work`, `/privacy`, `/basabasi/privacy`, `/kartu-ngobrol/privacy`, `/id`, `/id/work`, `/id/privacy`, `/id/basabasi/privacy`, `/id/kartu-ngobrol/privacy`; admin `/admin/*`. EN lives at the root, ID under the `/id` prefix.
 
 Every EN page pairs with its ID version through hreflang and the language toggle. The admin is not bilingual, is not in the sitemap and is blocked from indexing (`noindex`).
 
@@ -209,6 +209,8 @@ The v1 card is replaced by the case row (F2) and the Selected work item (F1); th
 
 **Basabasi privacy policy (v2.3.0).** A static, bilingual privacy policy for the Basabasi: The Game mobile app at `/basabasi/privacy` and `/id/basabasi/privacy` (the ID URL is linked from the app's About screen), required by Google Play and the App Store. It is written simply and honestly, not as a legal template, and only states what the app actually does: no personal data collected; player names, last session, topic history, settings and the Premium flag stay in local storage on the device; one one-time purchase handled by Google Play / the App Store; no account, analytics, ads or third parties; contact `hello@rifaldiradya.com`. Copy: the `basabasiPrivacy` and `seo.basabasiPrivacy` dictionary blocks. If the app ever adds data collection, this page is updated before that app version ships.
 
+**Kartu Ngobrol privacy policy (v2.4.0).** The same kind of page for Kartu Ngobrol: Lebih Dekat (published as Anyam Studio) at `/kartu-ngobrol/privacy` and `/id/kartu-ngobrol/privacy`, required by Google Play. It states only what the app does: no personal data collected; drawn cards, favourites, card box arrangement, cards the player writes, settings and the purchase state stay in local storage on the device (the phone's own backup may include them); "Buka semua kartu" is one one-time purchase handled by Google Play / the App Store; no account, analytics, ads or third parties; contact `anyamstudio.id@gmail.com`. Copy: `kartuNgobrolPrivacy` and `seo.kartuNgobrolPrivacy`. `/kartu-ngobrol` stays a 404. Updated before any app version that collects data ships.
+
 ### F9 — SEO foundation
 
 Full detail in section 9. Short acceptance:
@@ -301,7 +303,7 @@ Meta does not mention availability (D-26).
 **Crawl & index technical**
 
 - Rendering: public pages are rendered statically (SSG) with on-demand revalidation when the admin saves, so full HTML is available to crawlers.
-- Automatic `sitemap.xml`: 4 public pages + 2 site privacy pages + 2 Basabasi privacy pages, each with `xhtml:link` alternate hreflang; `lastmod` from the last project update, or from `privacyUpdated` / `basabasiPrivacyUpdated` in `lib/site-config.ts` for the privacy pages.
+- Automatic `sitemap.xml`: 4 public pages + 2 site privacy pages + 2 Basabasi privacy pages + 2 Kartu Ngobrol privacy pages, each with `xhtml:link` alternate hreflang; `lastmod` from the last project update, or from `privacyUpdated` / `basabasiPrivacyUpdated` / `kartuNgobrolPrivacyUpdated` in `lib/site-config.ts` for the privacy pages.
 - `robots.txt`: allow all, disallow `/admin` and `/api`, list the sitemap URL. AI crawlers (GPTBot, ClaudeBot, PerplexityBot) are allowed so the profile can be quoted in AI search.
 - Admin: `noindex, nofollow` via meta and header.
 - Custom 404 page per language with links back to the homepage and Work.
