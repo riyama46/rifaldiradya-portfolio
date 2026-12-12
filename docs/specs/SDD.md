@@ -168,6 +168,7 @@ Public GitHub repo, one production branch `main`. The structure below must be fo
 ├─ styles/globals.css          # tokens (CSS variables) + Tailwind + keyframes & motion
 ├─ drizzle/                    # SQL migration files
 ├─ public/cv/rifaldi-radya-pratama-cv.pdf   # static web CV without a phone number (D-14)
+├─ public/app-ads.txt                      # AdMob authorized sellers for Anyam Studio's apps (v2.4.5)
 ├─ scripts/ (hash-password.mts, migrate.mts, embed-migrations.mts, og-images.mts, icons.mts (v2 icons from the dark tokens, D-38), check-deploy.mts)
 ├─ instrumentation.ts          # validates every env when the production server starts
 ├─ drizzle.config.ts, docker-compose.yml

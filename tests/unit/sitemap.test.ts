@@ -24,7 +24,7 @@ describe("sitemap (PRD section 9)", () => {
     ]);
 
     const basabasi = entries.find((entry) => entry.url.endsWith("/id/basabasi/privacy"));
-    expect(basabasi?.lastModified).toEqual(new Date("2026-12-05T00:00:00Z"));
+    expect(basabasi?.lastModified).toEqual(new Date("2026-12-12T00:00:00Z"));
     expect(basabasi?.alternates?.languages).toEqual({
       en: "https://rifaldiradya.com/basabasi/privacy",
       id: "https://rifaldiradya.com/id/basabasi/privacy",

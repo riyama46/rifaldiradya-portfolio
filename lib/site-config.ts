@@ -25,10 +25,10 @@ export const siteConfig = {
   /** Matches "Last updated" on S-03; the privacy pages' sitemap lastmod. */
   privacyUpdated: "2026-10-17",
   /** Matches "Last updated" on S-05 (Basabasi app privacy); its sitemap lastmod (CHANGE v2.3.0). */
-  basabasiPrivacyUpdated: "2026-12-05",
+  basabasiPrivacyUpdated: "2026-12-12",
   /** Matches "Last updated" on S-06 (Kartu Ngobrol app privacy); its sitemap lastmod (CHANGE v2.4.0). */
   kartuNgobrolPrivacyUpdated: "2026-12-10",
-  /** Contact shown on the Kartu Ngobrol policy (Anyam Studio, the Play developer name). */
+  /** Contact shown on the Kartu Ngobrol and Basabasi policies (Anyam Studio, the Play developer name). */
   anyamStudioEmail: "anyamstudio.id@gmail.com",
   /** Hero stack line (CHANGE v2.2.0, Delta PRD section 4); scripts/og-images.mts reads the same list. */
   // Six short items so the hero still fits a 375 × 667 screen with the cookie banner (AC-1).
