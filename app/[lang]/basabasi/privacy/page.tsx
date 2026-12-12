@@ -27,7 +27,7 @@ export default async function BasabasiPrivacyPage({
       dict={dict}
       path={PATH}
       policy={dict.basabasiPrivacy}
-      email={siteConfig.contactEmail}
+      email={siteConfig.anyamStudioEmail}
     />
   );
 }

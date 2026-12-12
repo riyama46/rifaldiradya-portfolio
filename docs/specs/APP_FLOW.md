@@ -131,7 +131,7 @@ H1 + static text from the i18n dictionary: what is tracked (GA4, anonymous, only
 
 ### S-05 Basabasi privacy (`/basabasi/privacy`, `/id/basabasi/privacy`)
 
-G2 shell (footer without a back link). H1 `[basabasiPrivacy.title]`, updated date, intro, then sections in this order: What we collect · What stays on your phone (a `<ul>` of 4 items) · Premium purchase · Analytics, ads and third parties · Children · This website (link to S-03 in the same locale) · Changes to this policy · Contact (plain `mailto:hello@rifaldiradya.com`, not one of the 4 funnel kinds). Same layout as S-03; no Cookie settings button in the body, no dynamic data. `/basabasi` itself has no page (S-04).
+G2 shell (footer without a back link). H1 `[basabasiPrivacy.title]`, updated date, intro, then sections in this order: What we collect · What stays on your phone (a `<ul>` of 5 items: player names, own topics and House Rules, last session and topic history, settings incl. language and Premium state, when the last full-screen ad or rating request appeared) · Premium purchase · Ads, analytics and third parties (Google AdMob in the free version since app v1.1, v2.4.5) · Children · This website (link to S-03 in the same locale) · Changes to this policy · Contact (plain `mailto:anyamstudio.id@gmail.com`, not one of the 4 funnel kinds). Same layout as S-03; no Cookie settings button in the body, no dynamic data. `/basabasi` itself has no page (S-04).
 
 ### S-06 Kartu Ngobrol privacy (`/kartu-ngobrol/privacy`, `/id/kartu-ngobrol/privacy`)
 

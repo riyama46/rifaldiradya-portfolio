@@ -4,6 +4,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+## [2.4.5] - 2026-12-12
+
+### Fixed
+
+- Basabasi privacy policy (EN and ID) matches the app from v1.1: developer Anyam Studio, contact `anyamstudio.id@gmail.com`, Google AdMob ads in the free version (banner, capped full-screen ad, opt-in rewarded ad, G rating, EEA consent and ad privacy settings), Premium turns ads off, five items on the phone (adds own topics and House Rules, language, ad and rating timing), rating, sharing and feedback only on the player's action, ages 16+. Date and sitemap `lastmod`: 12 December 2026.
+
+### Added
+
+- `/app-ads.txt` (static file in `public/`) authorizing Google AdMob publisher `pub-7644321824381157`, so AdMob can verify Basabasi and Kartu Ngobrol.
+
 ## [2.4.4] - 2026-12-11
 
 ### Fixed
