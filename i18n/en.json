@@ -41,7 +41,7 @@
     },
     "basabasiPrivacy": {
       "title": "Basabasi: The Game Privacy Policy",
-      "description": "Privacy policy for the Basabasi: The Game mobile app: no personal data collected, everything stays on your phone, no ads or analytics."
+      "description": "Privacy policy for the Basabasi: The Game app: no account, game data stays on your phone, the free version shows Google AdMob ads, Premium has none."
     },
     "kartuNgobrolPrivacy": {
       "title": "Kartu Ngobrol: Lebih Dekat Privacy Policy",
@@ -232,30 +232,31 @@
   },
   "basabasiPrivacy": {
     "title": "Basabasi: The Game Privacy Policy",
-    "updated": "Last updated: 5 December 2026",
-    "intro": "Basabasi: The Game is a party game by Pal Studio (Rifaldi Radya Pratama) for Android and iOS. It collects no personal data. This page explains what the app keeps on your phone and what it never sends anywhere.",
+    "updated": "Last updated: 12 December 2026 (ads in the free version)",
+    "intro": "Basabasi: The Game is a party game by Anyam Studio (Rifaldi Radya Pratama) for Android and iOS. We ourselves collect no personal data. This page explains what the app keeps on your phone, and the part that involves someone else: ads from Google AdMob in the free version.",
     "collectTitle": "What we collect",
-    "collectBody": "Nothing. The app has no account or login and no server of its own. We don’t receive your name, contacts, location, device ID or anything you say while playing. The app doesn’t use the microphone or the camera.",
+    "collectBody": "Nothing. The app has no account or login and no server of its own. We don’t receive your name, contacts, location, device ID or anything you say while playing. The app doesn’t use the microphone, camera, location or contacts.",
     "deviceTitle": "What stays on your phone",
     "deviceIntro": "So the game works offline, the app saves a few things in its own storage on your device:",
     "deviceItems": [
       "the player names you type in;",
-      "your last session, so you can play it again;",
-      "which topics have come up, so they don’t repeat too soon;",
-      "your settings (sound on or off) and whether Premium is active."
+      "your own topics (Topik Kamu) and House Rules, whose text stays only on your phone;",
+      "your last session and which topics have come up, so you can play again and topics don’t repeat too soon;",
+      "your settings (language, sound on or off) and whether Premium is active;",
+      "when a full-screen ad or a rating request last appeared, so neither shows too often."
     ],
     "deviceOutro": "This data is not sent to us or anyone else. If your phone's backup is on, Android or iOS may include it in the backup to your own Google or iCloud account, as with any other app. Uninstalling the app or clearing its data deletes all of it from your phone.",
     "purchaseTitle": "Premium purchase",
-    "purchaseBody": "Premium is a one-time purchase handled entirely by Google Play or the App Store, under their own privacy policies. We never see your card or payment details. The app only saves on your phone that Premium is active, and asks the store again when you restore a purchase.",
-    "thirdTitle": "Analytics, ads and third parties",
-    "thirdBody": "None. The app has no analytics, no ads and no tracking, and it shares no data with third parties.",
+    "purchaseBody": "Premium is a one-time purchase handled entirely by Google Play or the App Store, under their own privacy policies. We never see your card or payment details. The app only saves on your phone that Premium is active, and asks the store again when you restore a purchase. Premium turns off all ads: the app no longer loads or requests them.",
+    "thirdTitle": "Ads, analytics and third parties",
+    "thirdBody": "The free version shows ads from Google AdMob (Google LLC): a small banner on the home screen, an occasional full-screen ad without video between rounds (at most once every 10 minutes), and a rewarded ad that only plays when you choose to watch it to unlock a topic. Ads are limited to general audiences (content rating G), and sensitive categories such as gambling, dating and alcohol are blocked. To serve and measure ads and to prevent fraud, the Google Mobile Ads SDK collects your phone’s advertising ID and other device identifiers, IP address (for approximate location), diagnostic information and ad interactions, and sends them encrypted to Google under Google’s Privacy Policy (policies.google.com/privacy). We never receive that data in a form that identifies you. In the European Economic Area, the UK and Switzerland, the app asks for your consent before data is used for personalised ads; you can change that choice at any time in About → Ad privacy settings (Tentang → Pengaturan privasi iklan). You can also reset or delete your advertising ID, or opt out of ad personalisation, in your phone’s settings. Rating requests use the built-in review feature of Google Play or the App Store, sharing your Final Results uses your phone’s share menu, and Send feedback opens your email app; the app sends nothing unless you choose to. Apart from that, the app has no analytics or crash reporting, no tracking, and shares no data with third parties.",
     "childrenTitle": "Children",
-    "childrenBody": "The app collects no personal data from anyone, children included.",
+    "childrenBody": "The app is intended for ages 16 and up and is not directed at children. We collect no personal data from anyone, children included.",
     "websiteTitle": "This website",
     "websiteBody": "This page is on rifaldiradya.com. How the website itself uses cookies and analytics is explained in {link}.",
     "websiteLink": "the website’s privacy policy",
     "changeTitle": "Changes to this policy",
-    "changeBody": "If the app ever starts collecting data, this page will be updated before that version is released, and the date at the top will change.",
+    "changeBody": "If the app ever starts collecting new data, this page will be updated before that version is released, and the date at the top will change.",
     "contactTitle": "Contact",
     "contactBody": "Questions about this policy: {email}."
   },

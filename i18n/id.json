@@ -41,7 +41,7 @@
     },
     "basabasiPrivacy": {
       "title": "Kebijakan Privasi Basabasi: The Game",
-      "description": "Kebijakan privasi app Basabasi: The Game: tidak ada data pribadi yang dikumpulkan, semuanya tetap di HP kamu, tanpa iklan dan tanpa analytics."
+      "description": "Kebijakan privasi app Basabasi: The Game: tanpa akun, data permainan tetap di HP kamu, versi gratis memakai iklan Google AdMob, Premium tanpa iklan."
     },
     "kartuNgobrolPrivacy": {
       "title": "Kebijakan Privasi Kartu Ngobrol: Lebih Dekat",
@@ -244,30 +244,31 @@
   },
   "basabasiPrivacy": {
     "title": "Kebijakan Privasi Basabasi: The Game",
-    "updated": "Terakhir diperbarui: 5 Desember 2026",
-    "intro": "Basabasi: The Game adalah party game dari Pal Studio (Rifaldi Radya Pratama) untuk Android dan iOS. App ini tidak mengumpulkan data pribadi apa pun. Halaman ini menjelaskan apa saja yang disimpan app di HP kamu, dan apa yang tidak pernah dikirim ke mana pun.",
+    "updated": "Terakhir diperbarui: 12 Desember 2026 (iklan di versi gratis)",
+    "intro": "Basabasi: The Game adalah party game dari Anyam Studio (Rifaldi Radya Pratama) untuk Android dan iOS. Kami sendiri tidak mengumpulkan data pribadi apa pun. Halaman ini menjelaskan apa saja yang disimpan app di HP kamu, dan bagian yang melibatkan pihak lain: iklan dari Google AdMob di versi gratis.",
     "collectTitle": "Data yang kami kumpulkan",
-    "collectBody": "Tidak ada. App ini tidak punya akun, login, atau server sendiri. Kami tidak menerima nama, kontak, lokasi, ID perangkat, atau apa pun yang kamu ucapkan saat main. App ini juga tidak memakai mikrofon atau kamera.",
+    "collectBody": "Tidak ada. App ini tidak punya akun, login, atau server sendiri. Kami tidak menerima nama, kontak, lokasi, ID perangkat, atau apa pun yang kamu ucapkan saat main. App ini juga tidak memakai mikrofon, kamera, lokasi, atau kontak.",
     "deviceTitle": "Yang tersimpan di HP kamu",
     "deviceIntro": "Supaya game bisa dimainkan offline, app menyimpan beberapa hal di penyimpanannya sendiri di perangkat kamu:",
     "deviceItems": [
       "nama pemain yang kamu ketik;",
-      "sesi terakhir, supaya bisa dimainkan lagi;",
-      "topik yang sudah keluar, supaya tidak cepat berulang;",
-      "setelan kamu (suara nyala atau mati) dan status Premium."
+      "topik buatanmu (Topik Kamu) dan Aturan Rumah, yang teksnya hanya ada di HP kamu;",
+      "sesi terakhir dan topik yang sudah keluar, supaya bisa main lagi dan topik tidak cepat berulang;",
+      "setelan kamu (bahasa, suara nyala atau mati) dan status Premium;",
+      "kapan iklan layar penuh atau permintaan rating terakhir muncul, supaya keduanya tidak terlalu sering."
     ],
     "deviceOutro": "Data ini tidak dikirim ke kami atau siapa pun. Kalau backup HP kamu aktif, Android atau iOS bisa ikut mencadangkannya ke akun Google atau iCloud kamu sendiri, sama seperti data app lain. Menghapus app atau menghapus data app akan menghapus semuanya dari HP kamu.",
     "purchaseTitle": "Pembelian Premium",
-    "purchaseBody": "Premium adalah pembelian sekali bayar yang sepenuhnya ditangani Google Play atau App Store, sesuai kebijakan privasi mereka masing-masing. Kami tidak pernah melihat data kartu atau pembayaran kamu. App hanya menyimpan di HP kamu bahwa Premium sudah aktif, dan bertanya lagi ke store saat kamu memulihkan pembelian.",
-    "thirdTitle": "Analytics, iklan, dan pihak ketiga",
-    "thirdBody": "Tidak ada. App ini tidak memakai analytics, tidak menampilkan iklan, tidak melacak, dan tidak membagikan data ke pihak ketiga.",
+    "purchaseBody": "Premium adalah pembelian sekali bayar yang sepenuhnya ditangani Google Play atau App Store, sesuai kebijakan privasi mereka masing-masing. Kami tidak pernah melihat data kartu atau pembayaran kamu. App hanya menyimpan di HP kamu bahwa Premium sudah aktif, dan bertanya lagi ke store saat kamu memulihkan pembelian. Premium mematikan semua iklan: app tidak lagi memuat atau meminta iklan.",
+    "thirdTitle": "Iklan, analytics, dan pihak ketiga",
+    "thirdBody": "Versi gratis menampilkan iklan dari Google AdMob (Google LLC): banner kecil di layar awal, sesekali iklan layar penuh tanpa video saat ganti ronde (paling sering sekali tiap 10 menit), dan iklan berhadiah yang hanya muncul kalau kamu sendiri memilih menontonnya untuk membuka topik. Iklan dibatasi untuk semua umur (rating konten G), dan kategori sensitif seperti judi, kencan, dan alkohol diblokir. Untuk menayangkan iklan, mengukurnya, dan mencegah penipuan, SDK Google Mobile Ads mengumpulkan ID iklan HP dan pengenal perangkat lain, alamat IP (untuk perkiraan lokasi kasar), informasi diagnostik, dan interaksi dengan iklan, lalu mengirimkannya terenkripsi ke Google sesuai Kebijakan Privasi Google (policies.google.com/privacy). Kami tidak menerima data itu dalam bentuk yang mengenali kamu. Di Wilayah Ekonomi Eropa, Inggris, dan Swiss, app meminta persetujuanmu dulu sebelum data dipakai untuk iklan yang dipersonalisasi; pilihan itu bisa diubah kapan saja di Tentang → Pengaturan privasi iklan. Kamu juga bisa mereset atau menghapus ID iklan, atau mematikan personalisasi iklan, di setelan HP. Permintaan rating memakai fitur ulasan bawaan Google Play atau App Store, membagikan Hasil Akhir memakai menu bagikan di HP kamu, dan Kirim masukan membuka app email kamu; app tidak mengirim apa pun tanpa kamu memilihnya. Selain itu, app tidak memakai analytics atau crash reporting, tidak melacak, dan tidak membagikan data ke pihak ketiga.",
     "childrenTitle": "Anak-anak",
-    "childrenBody": "App ini tidak mengumpulkan data pribadi dari siapa pun, termasuk anak-anak.",
+    "childrenBody": "App ini ditujukan untuk usia 16 tahun ke atas dan tidak ditujukan untuk anak-anak. Kami tidak mengumpulkan data pribadi dari siapa pun, termasuk anak-anak.",
     "websiteTitle": "Situs ini",
     "websiteBody": "Halaman ini ada di rifaldiradya.com. Cara situs ini sendiri memakai cookie dan analytics dijelaskan di {link}.",
     "websiteLink": "kebijakan privasi situs",
     "changeTitle": "Perubahan kebijakan",
-    "changeBody": "Kalau suatu saat app mulai mengumpulkan data, halaman ini akan diperbarui sebelum versi tersebut dirilis, dan tanggal di atas ikut berubah.",
+    "changeBody": "Kalau suatu saat app mulai mengumpulkan data baru, halaman ini akan diperbarui sebelum versi tersebut dirilis, dan tanggal di atas ikut berubah.",
     "contactTitle": "Kontak",
     "contactBody": "Pertanyaan tentang kebijakan ini: {email}."
   },
