@@ -2,7 +2,7 @@
 
 ## Specs (source of truth)
 
-- Current: docs/specs/ (check `version` and `status: current` in each file's header). Live: v2.4.3 (git tag on `main`).
+- Current: docs/specs/ (check `version` and `status: current` in each file's header). Latest version: top entry of docs/CHANGELOG.md (PATCH releases may be newer than the spec headers).
 - Active change: none (last: docs/changes/archive/2026-12-11-v2.4.0-kartu-ngobrol-privacy/)
   → Implement ONLY what the active change describes. Where it conflicts with docs/specs, the change wins.
 - docs/changes/archive/ is history only — never use it as requirements.
@@ -39,9 +39,17 @@
 1. Read the task (T-xx) and the docs sections it references.
 2. Write a short plan: files to change + acceptance criteria met.
 3. Implement small and focused.
-4. Run: npm run lint, npm run typecheck, npm run format:check, npm test (+ test:e2e when relevant), npm run build.
+4. While working, run only the tests for what you changed. Once, before the PR: npm run lint, npm run typecheck, npm run format:check, npm test (+ test:e2e when relevant), npm run build.
 5. Report: what was built, which ACs pass, what is not done.
 6. Decisions that depart from the docs are logged in docs/decisions/DECISIONS.md, then the docs are updated.
+
+## Testing and scope
+
+- Test only what you changed, once. Run the full suite once, before the PR.
+- No benchmarks, old-vs-new comparisons or re-runs of passing tests unless Pal asks.
+- Do what was asked. List other work worth doing at the end and leave it alone.
+- Check as much as needed for hard-to-reproduce bugs, migrations, payments and store releases.
+- Weigh another agent's objection against the docs, then decide. Pal's approval gates still apply.
 
 <!-- BEGIN:nextjs-agent-rules -->
 
