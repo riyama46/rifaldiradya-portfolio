@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+## [2.4.6] - 2026-12-31
+
+### Security
+
+- `next` and `eslint-config-next` 16.4.5 → 16.5.3: includes the eight fixes of the December 2026 Next.js security release (fixed in 16.5.2). `sharp` moves to 0.35.6 with it.
+- Lockfile-only updates of dev and transitive packages: `vite` 8.4.6 (critical, only for a dev server exposed to the network), `semver` 6.3.2 / 7.8.6 and `minimatch` 11.0.31. The four moderate `esbuild` / `drizzle-kit` findings stay, for the reason given in 2.4.3.
+
 ## [2.4.5] - 2026-12-12
 
 ### Fixed
